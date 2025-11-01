@@ -4,4 +4,68 @@ cdn
 
 crossorigin
 
-Git vs github
+
+EP02
+- Git vs github
+
+- npm is a package manager
+
+    anything but not "node package manager"
+
+
+
+
+- "package.json" is a configuration for npm
+
+- most important package is a "bundler"
+
+(install bundler as dev-dependencies)
+
+- dependencies 
+
+    1️⃣ normal dependencies
+
+        npm i ...
+
+    2️⃣ dev dependencies
+
+        npm install -D parcel
+
+
+- carrot & tilde in package.json
+
+    carrot to update minor updates
+    tilde to update major updates 
+
+
+
+package.json vs package.lock.json 40:55
+
+package.json file is the configuration file of all the packages we use in our project,
+it can have tilde and carrot inside the package.json,
+so when the packages updates the versions gets updated automatically
+package.lock.json this is the file which stores, what exactly,
+the exact version, and all the meta data about the package we have installed.
+the main use of package.lock.json is to retrieve the details of the packages.
+As our project grows the packages in the project will also increases,
+and we will not be pushing our nodemodules, which contains all the package data.
+and when we need these data we will use the package.lock.json to fetch the proper packages we were using on project.
+
+
+- Transitive dependencies
+
+- Every packages in the project will be having its own package & package.lock.json files
+
+
+- npx command is to execute respective package
+
+
+- parcel
+
+    dev build
+    hot module replacement
+    consistent hashing
+    code splitting
+    differential bundling
+
+component composition
